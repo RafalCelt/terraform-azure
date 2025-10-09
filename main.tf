@@ -12,7 +12,7 @@ terraform {
     organization = "rafal-celt-org"
 
     workspaces {
-      name = "remotestate-az-home"
+      name = "TerrafomCI"
     }
   }
 }
